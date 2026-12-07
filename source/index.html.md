@@ -1110,6 +1110,7 @@ message | string | transfer message
 | X-App-Key | header | app key | Yes | string |
 | coinName | body | coin type | Yes | string |
 | address | body | receive wallet address | Yes | string |
+| onlySelf | body | when true, the added whitelist address is only authorized for the wallet belonging to the calling appkey | No | boolean |
 
 **Response Result**
 

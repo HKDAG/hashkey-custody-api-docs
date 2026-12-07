@@ -1369,6 +1369,7 @@ value | string | the interest value
 | X-App-Key | header | app key | Yes | string |
 | coinName | body | coin type | Yes | string |
 | address | body | receive wallet address | Yes | string |
+| onlySelf | body | 为 true 时添加的白名单授权钱包仅限于调用 appkey 所属的钱包 | No | boolean |
 
 **响应结果**
 
